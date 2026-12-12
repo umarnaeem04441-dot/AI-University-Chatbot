@@ -161,55 +161,21 @@ def parse_sections(data):
 # 6. SMART QUESTION SEARCH
 # ==========================================
 
-TOPIC_KEYWORDS = {
-
     "university": [
-        "university name", "name of university",
-        "what is iub", "about iub",
-        "tell me about university",
-        "university introduction"
+        "university", "uni", "iub", "name", "naam",
+        "about", "introduction", "intro"
     ],
 
     "location": [
-        "location", "where", "address",
-        "city", "located", "where is iub"
+        "location", "where", "address", "city",
+        "located", "kahan", "kahan hai", "kidhar"
     ],
 
     "programs": [
-        "program", "programs", "degree",
-        "degrees", "course", "courses",
-        "bs computer science",
-        "software engineering",
-        "information technology",
-        "what can i study",
-        "what do you offer"
+        "program", "programs", "degree", "degrees",
+        "course", "courses", "study", "parh",
+        "kya kya", "what can i study", "what do you offer"
     ],
-
-    "departments": [
-        "department", "departments",
-        "faculty", "academic department"
-    ],
-
-    "admission": [
-        "admission", "apply", "application",
-        "how to get admission",
-        "admission procedure",
-        "enrollment", "documents required"
-    ],
-
-    "facilities": [
-        "facilities", "library", "computer lab",
-        "sports", "hostel", "cafeteria",
-        "campus facilities"
-    ],
-
-    "fees": [
-        "fee", "fees", "tuition",
-        "fee structure", "semester fee",
-        "charges"
-    ]
-
-}
 
 
 SECTION_MAPPING = {
