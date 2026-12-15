@@ -10,11 +10,8 @@ pip install -r requirements.txt
 
 Create `.streamlit/secrets.toml` by copying `.streamlit/secrets.toml.example`, then set a private password:
 
-```toml
-ADMIN_PASSWORD = "umarnaeem"
-```
 
-Start the portfolio:
+
 
 ```powershell
 streamlit run app.py
